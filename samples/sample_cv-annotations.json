@@ -1,0 +1,187 @@
+{
+  "schema": "resum-annotation-example-v2",
+  "source_file": "sample_cv.pdf",
+  "sha256": "edbcda7ce39b094f7d946f84b7ce0ebc821df3561ee593527e778a84edf045b7",
+  "pages": [
+    {
+      "page_index": 0,
+      "width": 595.0,
+      "height": 842.0,
+      "unit": "pt",
+      "regions": [
+        {
+          "id": "name",
+          "label": "NAME",
+          "bbox": [
+            35.0,
+            78.8,
+            278.38,
+            100.78
+          ],
+          "text": "Alex Nguyen | Backend Developer",
+          "text_raw": "Alex Nguyen | Backend Developer\n",
+          "entities": [
+            {
+              "type": "PERSON",
+              "start": 0,
+              "end": 11,
+              "text": "Alex Nguyen"
+            },
+            {
+              "type": "JOB_TITLE",
+              "start": 14,
+              "end": 31,
+              "text": "Backend Developer"
+            }
+          ]
+        },
+        {
+          "id": "contact",
+          "label": "CONTACT",
+          "bbox": [
+            35.0,
+            131.02,
+            131.74,
+            172.29
+          ],
+          "text": "CONTACT\nalex@example.com",
+          "text_raw": "CONTACT\nalex@example.com\n",
+          "entities": [
+            {
+              "type": "EMAIL",
+              "start": 8,
+              "end": 24,
+              "text": "alex@example.com"
+            }
+          ]
+        },
+        {
+          "id": "skills",
+          "label": "SKILLS",
+          "bbox": [
+            35.0,
+            206.02,
+            94.92,
+            285.29
+          ],
+          "text": "SKILLS\nPython\nDocker\nPostgreSQL",
+          "text_raw": "SKILLS\nPython\nDocker\nPostgreSQL\n",
+          "entities": [
+            {
+              "type": "SKILL",
+              "start": 7,
+              "end": 13,
+              "text": "Python"
+            },
+            {
+              "type": "SKILL",
+              "start": 14,
+              "end": 20,
+              "text": "Docker"
+            },
+            {
+              "type": "SKILL",
+              "start": 21,
+              "end": 31,
+              "text": "PostgreSQL"
+            }
+          ]
+        },
+        {
+          "id": "exp",
+          "label": "EXPERIENCE",
+          "bbox": [
+            245.0,
+            131.02,
+            340.99,
+            210.29
+          ],
+          "text": "EXPERIENCE\nExample Company\nBackend Developer\n2023 - 2026",
+          "text_raw": "EXPERIENCE\nExample Company\nBackend Developer\n2023 - 2026\n",
+          "entities": []
+        },
+        {
+          "id": "edu",
+          "label": "EDUCATION",
+          "bbox": [
+            245.0,
+            271.02,
+            394.17,
+            331.29
+          ],
+          "text": "EDUCATION\nExample University\nBachelor of Computer Science",
+          "text_raw": "EDUCATION\nExample University\nBachelor of Computer Science\n",
+          "entities": []
+        }
+      ],
+      "items": [
+        {
+          "id": "exp1",
+          "label": "EXPERIENCE_ITEM",
+          "bbox": [
+            245.0,
+            157.18,
+            340.99,
+            210.29
+          ],
+          "text": "Example Company\nBackend Developer\n2023 - 2026",
+          "text_raw": "Example Company\nBackend Developer\n2023 - 2026\n",
+          "entities": [
+            {
+              "type": "ORG",
+              "start": 0,
+              "end": 15,
+              "text": "Example Company"
+            },
+            {
+              "type": "JOB_TITLE",
+              "start": 16,
+              "end": 33,
+              "text": "Backend Developer"
+            },
+            {
+              "type": "DATE",
+              "start": 34,
+              "end": 45,
+              "text": "2023 - 2026"
+            }
+          ],
+          "parent_id": "exp"
+        },
+        {
+          "id": "edu1",
+          "label": "EDUCATION_ITEM",
+          "bbox": [
+            245.0,
+            297.17,
+            394.17,
+            331.29
+          ],
+          "text": "Example University\nBachelor of Computer Science",
+          "text_raw": "Example University\nBachelor of Computer Science\n",
+          "entities": [
+            {
+              "type": "SCHOOL",
+              "start": 0,
+              "end": 18,
+              "text": "Example University"
+            },
+            {
+              "type": "DEGREE",
+              "start": 19,
+              "end": 27,
+              "text": "Bachelor"
+            },
+            {
+              "type": "MAJOR",
+              "start": 31,
+              "end": 47,
+              "text": "Computer Science"
+            }
+          ],
+          "parent_id": "edu"
+        }
+      ]
+    }
+  ]
+}
